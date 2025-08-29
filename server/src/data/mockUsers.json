@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "fg",
+      "email": "dcwitch605@gmail.com",
+      "password": "1234567",
+      "role": "user",
+      "created_at": "2025-05-09T07:28:32.605Z"
+    }
+  ],
+  "nextId": 2
+}

@@ -1,0 +1,16 @@
+# Зависимости
+node_modules/
+
+# Файлы сборки
+build/
+dist/
+
+# Файлы конфигурации и временные файлы
+.env
+.env.local
+.DS_Store
+npm-debug.log
+yarn-error.log
+
+# Файлы IDE
+.vscode/
